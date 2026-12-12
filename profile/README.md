@@ -1,6 +1,6 @@
 <div align="center">
 
-# JPG Tech
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JPG-Tech-dev/.github/main/assets/logo-jpgtech-dark.png" /><img src="https://raw.githubusercontent.com/JPG-Tech-dev/.github/main/assets/logo-jpgtech-light.png" alt="JPG Tech" width="520" /></picture>
 
 ### Software sob medida, do site ao sistema completo.
 
